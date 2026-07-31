@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Startup Success Predictor</title>
+  </head>
+  <body>
+    <h1>Startup Success Predictor</h1>
+
+    <form id="predict-form">
+      <label>Funding (Lakh INR): <input name="funding" type="number" value="50" step="0.1"></label><br>
+      <label>Founders: <input name="founders" type="number" value="2"></label><br>
+      <label>Experience (years): <input name="experience" type="number" value="5" step="0.1"></label><br>
+      <label>Industry: <input name="industry" value="Other"></label><br>
+      <label>Team size: <input name="team_size" type="number" value="20"></label><br>
+      <label>Competition: <select name="competition"><option>Low</option><option selected>Medium</option><option>High</option></select></label><br>
+      <label>Burn rate (Lakh INR): <input name="burn_rate" type="number" value="10" step="0.1"></label><br>
+      <label>Active customers: <input name="active_customers" type="number" value="1000"></label><br>
+      <label>Retention (%): <input name="retention" type="number" value="70" step="0.1"></label><br>
+      <button type="submit">Predict</button>
+    </form>
+
+    <div id="result"></div>
+
+    <script src="/public/script.js"></script>
+  </body>
+  </html>
